@@ -1,4 +1,4 @@
-# Aplicación con IA (Semana 1)
+# Asistente de la Cohorte · Entregable T2 IA
 
 Maqueta navegable y flujo de interacción de un **Asistente de la Cohorte**: un asistente con IA que responde dudas sobre calendario, sesiones y entregas.
 
@@ -33,8 +33,8 @@ docs/
 
 ## Enlaces de la entrega
 
-- **Repositorio:** https://github.com/TU-USUARIO/asistente-cohorte-ia
-- **Chatbot publicado:** PEGA-AQUÍ-EL-ENLACE.lovable.app
+- **Repositorio:** https://github.com/yulianadurangoh/asistente-cohorte-ia.git
+- **Chatbot publicado:** https://cohort-calendar-compass.lovable.app
 
 ## Documentos
 

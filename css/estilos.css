@@ -1,0 +1,153 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f5fb;
+  color: #1d2140;
+  margin: 0;
+}
+
+.contenedor {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.encabezado h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.encabezado p {
+  margin: 0;
+  color: #5d6380;
+  font-size: 14px;
+}
+
+.boton-coach {
+  background-color: #1f9d74;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.aviso {
+  background-color: #fdf3e1;
+  border: 1px solid #f2d9a8;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.chat {
+  margin: 20px 0;
+  min-height: 300px;
+}
+
+.mensaje-usuario {
+  background-color: #6c5ce7;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 12px;
+  margin-left: auto;
+  margin-bottom: 12px;
+  width: fit-content;
+}
+
+.mensaje-asistente {
+  background-color: white;
+  border: 1px solid #e3e5f0;
+  padding: 12px 16px;
+  border-radius: 12px;
+  max-width: 85%;
+  margin-bottom: 12px;
+}
+
+.error    { background-color: #fde8e8; border-color: #f5c2c2; }
+.no-se    { background-color: #fdf3e1; border-color: #f2d9a8; }
+.delicado { background-color: #e3f6ef; border-color: #bfe8d8; }
+
+.etiqueta {
+  font-size: 12px;
+  color: #5d6380;
+}
+
+.fuente {
+  border-top: 1px dashed #e3e5f0;
+  padding-top: 8px;
+  font-size: 14px;
+  color: #5d6380;
+}
+
+.opcion {
+  display: inline-block;
+  background-color: #ece9ff;
+  color: #6c5ce7;
+  border: 1px solid #d6d0ff;
+  padding: 8px 12px;
+  border-radius: 20px;
+  margin: 4px 4px 4px 0;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.vacio {
+  text-align: center;
+}
+
+.sugerencia {
+  display: block;
+  background-color: white;
+  border: 1px solid #e3e5f0;
+  border-radius: 12px;
+  padding: 12px;
+  margin: 8px 0;
+  color: #1d2140;
+  text-decoration: none;
+  text-align: left;
+}
+
+.formulario {
+  display: flex;
+  gap: 8px;
+  background-color: white;
+  border: 1px solid #e3e5f0;
+  border-radius: 12px;
+  padding: 8px;
+}
+
+.formulario input {
+  flex: 1;
+  border: none;
+  font-size: 16px;
+  padding: 8px;
+}
+
+.formulario button {
+  background-color: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.menu-maqueta {
+  background-color: #1d2140;
+  padding: 10px 16px;
+  font-size: 14px;
+  color: white;
+}
+
+.menu-maqueta a {
+  color: white;
+  margin-right: 12px;
+}

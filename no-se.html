@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>No sé · Asistente de la Cohorte</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="menu-maqueta">
+    Menú de la maqueta (no es parte de la app):
+    <a href="index.html">1. Vacío</a>
+    <a href="cargando.html">2. Cargando</a>
+    <a href="respuesta.html">3. Respuesta</a>
+    <a href="error.html">4. Error</a>
+    <a href="no-se.html">No sé</a>
+    <a href="delicado.html">Tema delicado</a>
+  </nav>
+
+  <div class="contenedor">
+
+    <header class="encabezado">
+      <div>
+        <h1>Asistente de la Cohorte</h1>
+        <p>Dudas sobre calendario, sesiones y entregas</p>
+      </div>
+      <a class="boton-coach" href="coach.html">Hablar con un coach</a>
+    </header>
+
+    <p class="aviso">
+      ⚠️ <b>Soy una IA, no una persona.</b> Puedo equivocarme o no tener la información
+      actualizada. Revisa siempre la fuente. Para temas de salud, notas o decisiones
+      personales, habla con un coach.
+    </p>
+
+    <main class="chat">
+      <p class="mensaje-usuario">¿Cuál es el clima mañana?</p>
+
+      <div class="mensaje-asistente no-se">
+        <p class="etiqueta">Asistente</p>
+        <p><b>No encontré eso en los documentos de la cohorte.</b></p>
+        <p>Prefiero decirte que no sé antes que inventar una respuesta. Solo respondo sobre calendario, sesiones y entregas. Puedes:</p>
+
+        <a class="opcion" href="index.html">✏️ Reformular la pregunta</a>
+        <a class="opcion" href="coach.html">🙋 Hablar con una persona</a>
+      </div>
+    </main>
+
+    <form class="formulario" action="cargando.html">
+      <input type="text" placeholder="Ej.: ¿Cuándo es la sesión de IA?">
+      <button type="submit">Enviar</button>
+    </form>
+
+  </div>
+
+</body>
+</html>

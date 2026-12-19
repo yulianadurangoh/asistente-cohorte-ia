@@ -41,6 +41,7 @@ docs/
 - `docs/flujo-de-interaccion.md`: recorrido de una pregunta y estados de la interfaz.
 - `docs/resumen-funciones-y-decisiones.md`: uso por varios usuarios, aviso de IA, medidas contra datos inventados, IA responsable y modelo elegido.
 - `docs/prompt-lovable.md`: prompt usado para crear el chatbot en Lovable.
+- `docs/matriz-seleccion-proveedor.md`: comparación de opciones y modelo elegido.
 
 ## Seguridad
 
